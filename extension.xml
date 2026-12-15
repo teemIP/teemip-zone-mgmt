@@ -7,9 +7,9 @@
 	<description><![CDATA[TeemIP extension to manage DNS views, zones and DNS records]]></description>
 	<version>3.3.2</version>
 	<release_date>2026-12-15</release_date>
-	<version_description><![CDATA[Enhancements from 3.3.1: See Wiki at https://wiki.teemip.net/doku.php?id=extensions:teemip-zone-mgmt]]></version_description>
+	<version_description><![CDATA[Enhancements from 3.3.1: See Wiki at https://wiki.teemip.com/doku.php?id=extensions:teemip-zone-mgmt]]></version_description>
 	<itop_version_min>3.2.1</itop_version_min>
 	<status>stable</status>
 	<mandatory>false</mandatory>
-	<more_info_url>https://wiki.teemip.net/doku.php?id=extensions:teemip-zone-mgmt</more_info_url>
+	<more_info_url>https://wiki.teemip.com/doku.php?id=extensions:teemip-zone-mgmt</more_info_url>
 </extension>
