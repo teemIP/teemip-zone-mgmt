@@ -3,8 +3,8 @@
 	<extension_code>teemip-zone-mgmt</extension_code>
 	<company>TeemIp</company>
 	<author><![CDATA[Christophe Naud]]></author>
-	<label><![CDATA[TeemIP Zone Management]]></label>
-	<description><![CDATA[TeemIP extension to manage DNS views, zones and DNS records]]></description>
+	<label><![CDATA[teemIP Zone Management]]></label>
+	<description><![CDATA[teemIP extension to manage DNS views, zones and DNS records]]></description>
 	<version>3.3.2</version>
 	<release_date>2026-12-15</release_date>
 	<version_description><![CDATA[Enhancements from 3.3.1: See Wiki at https://wiki.teemip.com/doku.php?id=extensions:teemip-zone-mgmt]]></version_description>
