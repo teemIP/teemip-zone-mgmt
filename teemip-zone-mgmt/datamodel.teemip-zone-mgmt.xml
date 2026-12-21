@@ -132,7 +132,6 @@
         <field id="zones_list" xsi:type="AttributeLinkedSet">
           <linked_class>Zone</linked_class>
           <ext_key_to_me>view_id</ext_key_to_me>
-          <tracking_level/>
           <edit_mode/>
         </field>
       </fields>
@@ -292,7 +291,6 @@
             <attribute id="org_id"/>
           </dependencies>
           <sql>view_id</sql>
-          <filter/>
           <is_null_allowed>true</is_null_allowed>
           <target_class>View</target_class>
           <on_target_delete>DEL_MANUAL</on_target_delete>
@@ -1081,7 +1079,6 @@
             <attribute id="org_id"/>
           </dependencies>
           <sql>view_id</sql>
-          <filter/>
           <is_null_allowed>true</is_null_allowed>
           <target_class>View</target_class>
           <on_target_delete>DEL_MANUAL</on_target_delete>
@@ -2057,7 +2054,6 @@ JS
             <attribute id="org_id"/>
           </dependencies>
           <sql>ip_id</sql>
-          <filter/>
           <is_null_allowed>false</is_null_allowed>
           <target_class>IPv6Address</target_class>
           <on_target_delete>DEL_MANUAL</on_target_delete>
@@ -4506,7 +4502,6 @@ JS
             <attribute id="zone_id"/>
           </dependencies>
           <sql>previous_segment_id</sql>
-          <filter/>
           <is_null_allowed>true</is_null_allowed>
           <target_class>TXTRecord</target_class>
           <on_target_delete>DEL_MANUAL</on_target_delete>
@@ -4517,7 +4512,6 @@ JS
             <attribute id="zone_id"/>
           </dependencies>
           <sql>next_segment_id</sql>
-          <filter/>
           <is_null_allowed>true</is_null_allowed>
           <target_class>TXTRecord</target_class>
           <on_target_delete>DEL_MANUAL</on_target_delete>
