@@ -491,6 +491,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', array(
 Dict::Add('ZH CN', 'Chinese', '简体中文', array(
     'UI:ZoneManagement:Action:New:Zone:V4:WrongFormat' => '格式错误：IPv4反向区域格式为x.[y.][z.]in-addr.arpa.或u-v.x.y.z.in-addr.arpa.！',
     'UI:ZoneManagement:Action:New:Zone:V6:WrongFormat' => '格式错误：IPv6反向区域格式为x1.[x2.]...[xi.]ip6.arpa.！',
+    'UI:ZoneManagement:Action:New:Zone:SerialOutOfRange' => '序列号必须在0到4294967295之间！',
     'UI:ZoneManagement:Action:New:lnkFunctionalCIToZone:WrongCIClass' => '授权服务器只能是服务器、虚拟机、网络设备、集群网络或应用解决方案类别！',
 ));
 

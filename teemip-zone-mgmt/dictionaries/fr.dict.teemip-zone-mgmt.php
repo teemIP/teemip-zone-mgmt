@@ -520,6 +520,7 @@ Dict::Add('FR FR', 'French', 'Français', array(
 Dict::Add('FR FR', 'French', 'Français', array(
 	'UI:ZoneManagement:Action:New:Zone:V4:WrongFormat' => 'Mauvais format: le format d\'une zone reverse IPv4 est x.[y.][z.]in-addr.arpa. ou u-v.x.y.z.in-addr.arpa. !',
 	'UI:ZoneManagement:Action:New:Zone:V6:WrongFormat' => 'Mauvais format: le format d\'une zone reverse IPv6 est x1.[x2.]...[x31.]ip6.arpa. !',
+	'UI:ZoneManagement:Action:New:Zone:SerialOutOfRange' => 'Le numéro de série doit être compris entre 0 et 4294967295 !',
 	'UI:ZoneManagement:Action:New:lnkFunctionalCIToZone:WrongCIClass' => 'Un serveur authoritaire ne peut être que de classe Serveur, Machine Virtuelle, Equipement réseau, Cluster réseau ou Solution Applicative !',
 ));
 

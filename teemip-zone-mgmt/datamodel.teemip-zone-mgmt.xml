@@ -1136,10 +1136,12 @@
           <default_value/>
           <is_null_allowed>false</is_null_allowed>
         </field>
-        <field id="serial" xsi:type="AttributeInteger">
+        <field id="serial" xsi:type="AttributeDecimal">
           <sql>serial</sql>
           <default_value/>
           <is_null_allowed>false</is_null_allowed>
+          <digits>10</digits>
+          <decimals>0</decimals>
           <tracking_level>none</tracking_level>
         </field>
         <field id="refresh" xsi:type="AttributeDuration">
@@ -1234,6 +1236,9 @@
           <type>EventListener</type>
           <code><![CDATA[    public function OnZoneCheckToWriteRequestedByZoneMgmt(Combodo\iTop\Service\Events\EventData $oEventData): void
     {
+		if (($this->Get('serial') < 0) || ($this->Get('serial') > 4294967295)) {
+			$this->AddCheckIssue(Dict::S('UI:ZoneManagement:Action:New:Zone:SerialOutOfRange'));
+		}
 		$sMapping = $this->Get('mapping');
 		$sName = $this->Get('name');
 		if ($sMapping == 'ipv4reverse') {
