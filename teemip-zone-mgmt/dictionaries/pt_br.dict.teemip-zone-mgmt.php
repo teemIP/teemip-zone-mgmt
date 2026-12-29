@@ -515,6 +515,7 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	'UI:ZoneManagement:Action:New:Zone:V4:WrongFormat' => 'Formato incorreto: o formato de zona reversa IPv4 é x.[y.][z.]in-addr.arpa. ou u-v.x.y.z.in-addr.arpa. !',
 	'UI:ZoneManagement:Action:New:Zone:V6:WrongFormat' => 'Formato incorreto: o formato de zona reversa IPv6 é x1.[x2.]...[xi.]ip6.arpa. !',
+	'UI:ZoneManagement:Action:New:Zone:SerialOutOfRange' => 'O número de série deve estar entre 0 e 4294967295!',
 	'UI:ZoneManagement:Action:New:lnkFunctionalCIToZone:WrongCIClass' => 'Um servidor autoritativo só pode ser da classe Servidor, Máquina Virtual, Dispositivo de Rede, Rede de Cluster ou Solução de Aplicação !',
 ));
 

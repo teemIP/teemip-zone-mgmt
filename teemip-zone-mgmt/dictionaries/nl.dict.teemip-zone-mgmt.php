@@ -521,6 +521,7 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'UI:ZoneManagement:Action:New:Zone:V4:WrongFormat' => 'Onjuist formaat: het formaat van een IPv4-reverse zone is x.[y.][z.]in-addr.arpa. of u-v.x.y.z.in-addr.arpa. !',
 	'UI:ZoneManagement:Action:New:Zone:V6:WrongFormat' => 'Onjuist formaat: het formaat van een IPv6-reverse zone is x1.[x2.]...[xi.]ip6.arpa. !',
+	'UI:ZoneManagement:Action:New:Zone:SerialOutOfRange' => 'Het serienummer moet tussen 0 en 4294967295 liggen!',
 	'UI:ZoneManagement:Action:New:lnkFunctionalCIToZone:WrongCIClass' => 'Een gezaghebbende server kan alleen van de klasse Server, Virtuele machine, Netwerkapparaat, Netwerkcluster of Applicatie-oplossing zijn!',
 ));
 

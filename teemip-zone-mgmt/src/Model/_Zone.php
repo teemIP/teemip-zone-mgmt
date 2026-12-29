@@ -611,7 +611,8 @@ HTML
                 break;
 
             case 'increment_by_one':
-                $sSerial = $this->Get('serial') + 1;
+                // Unsigned 32-bit integer: 1 follows 4294967295 and is seen as more recent (RFC 1982)
+                $sSerial = ($this->Get('serial') % 4294967295) + 1;
                 break;
 
             case 'managed_remotely':
